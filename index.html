@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Faraz Zargari — PhD student at the University of Alberta researching online optimization, resource allocation, and algorithmic fairness.">
+  <meta name="color-scheme" content="light">
+  <title>Faraz Zargari | Academic Homepage</title>
+  <style>
+    :root{--ink:#222b37;--muted:#586474;--link:#225997;--line:#e2e7ed;--paper:#fff;--soft:#f4f6f9}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible{outline:3px solid var(--link);outline-offset:4px}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:10px;z-index:10}
+    .wrap{max-width:1060px;margin:auto;padding:0 32px}
+    header{border-bottom:1px solid var(--line)}
+    header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+    .brand{font-size:19px;font-weight:650;color:var(--ink)}
+    nav{display:flex;flex-wrap:wrap;gap:22px;font-size:14px}
+    nav a{color:var(--muted)}
+    .layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:54px;padding-top:55px;padding-bottom:60px;align-items:start}
+    aside{padding-top:5px}
+    .portrait{width:160px;height:160px;background:var(--soft);border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:#6b7c91;font:42px Georgia,serif;overflow:hidden}
+    .portrait img{width:100%;height:100%;object-fit:cover}
+    .side-name{font-size:20px;font-weight:650;margin:18px 0 4px}
+    .side-info{font-size:14px;color:var(--muted);margin:0}
+    .links{list-style:none;padding:0;margin:20px 0 0;font-size:14px}
+    .links li{margin:7px 0}
+    .links a{display:inline-flex;align-items:center;gap:8px}
+    .links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.2}
+    h1{font-size:42px;letter-spacing:-1px;margin:0 0 8px}
+    .subtitle{font-size:17px;color:var(--muted);margin:0 0 24px}
+    p{margin:0 0 15px}
+    section+section{margin-top:40px}
+    h2{font-size:27px;border-bottom:1px solid var(--line);padding-bottom:12px;margin:0 0 20px}
+    .topics{padding-left:20px;margin:8px 0 0}
+    .topics li{padding:2px 0}
+    .pub{padding:0 0 19px;margin:0 0 19px;border-bottom:1px solid var(--line)}
+    .pub:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+    .venue{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+    .pub h3{font-size:17px;line-height:1.45;margin:0 0 5px;font-weight:650}
+    .authors{font-size:14px;color:var(--muted);margin:0 0 6px}
+    .paper-links{display:flex;gap:15px;font-size:14px}
+    .education{list-style:none;margin:0;padding:0}
+    .education li+li{margin-top:15px}
+    .education span{display:block;color:var(--muted);font-size:14px}
+    footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted);padding:20px 0}
+    @media(max-width:720px){.wrap{padding-left:22px;padding-right:22px}.layout{grid-template-columns:1fr;gap:30px;padding-top:30px}.portrait{width:112px;height:112px;font-size:32px}aside{display:grid;grid-template-columns:112px 1fr;gap:8px 20px;align-items:center}.portrait{grid-row:1/3}.side-name{margin:0}.links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 18px;margin:3px 0 0}h1{font-size:35px}nav{gap:15px}header .wrap{gap:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#about">Faraz Zargari</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">Home</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside aria-label="Profile">
+      <!-- To add a headshot, replace the initials div below with:
+           <div class="portrait"><img src="profile.jpg" alt="Faraz Zargari"></div> -->
+      <div class="portrait" aria-hidden="true">FZ</div>
+      <div>
+        <p class="side-name">Faraz Zargari</p>
+        <p class="side-info">PhD Student<br>University of Alberta<br>Edmonton, Canada</p>
+      </div>
+      <ul class="links">
+        <li><a href="mailto:fzargari@ualberta.ca"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a></li>
+        <li><a href="https://github.com/Fzargari"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.7-1.6 6.7-7.4A5.7 5.7 0 0 0 19 4c.2-1 .1-2-.4-3 0 0-1.2-.4-4 1.6a14 14 0 0 0-5.2 0C6.6.6 5.4 1 5.4 1 4.9 2 4.8 3 5 4a5.7 5.7 0 0 0-1.7 3.9c0 5.8 3.4 7 6.7 7.4A3.5 3.5 0 0 0 9 18v4"/></svg>GitHub</a></li>
+        <li><a href="https://orcid.org/0009-0007-2680-0494"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 10v6m0-9h.01M12 10h2a3 3 0 0 1 0 6h-2z"/></svg>ORCID</a></li>
+        <!-- Add verified Google Scholar and LinkedIn links here.
+             Once cv.pdf is uploaded, add: <li><a href="cv.pdf">CV (PDF)</a></li> -->
+      </ul>
+    </aside>
+    <main id="main">
+      <section id="about">
+        <h1>Faraz Zargari</h1>
+        <p class="subtitle">PhD student · University of Alberta</p>
+        <p>Hi! I am a PhD student at the University of Alberta, working under the supervision of Prof. Yunwei Ryan Li and <a href="https://xiaoqitan.org/">Prof. Xiaoqi Tan</a>. I also completed my master's degree at the University of Alberta.</p>
+        <p>My research focuses on sequential decision-making under uncertainty, with an emphasis on online optimization and resource allocation. I am particularly interested in designing algorithms with provable performance guarantees that balance efficiency and fairness when resources are limited.</p>
+      </section>
+      <section id="research">
+        <h2>Research interests</h2>
+        <ul class="topics">
+          <li>Online algorithms and competitive analysis</li>
+          <li>Online resource allocation and matching</li>
+          <li>Algorithmic fairness and multi-objective optimization</li>
+          <li>Sequential decision-making and learning-augmented algorithms</li>
+        </ul>
+      </section>
+      <section id="publications">
+        <h2>Selected publications</h2>
+        <!-- Add new publications as articles, newest first. -->
+        <article class="pub">
+          <p class="venue">NeurIPS 2025</p>
+          <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/1e4ee602db582b0a8c36d24d8e29dd0b-Abstract-Conference.html">Online Multi-Class Selection with Group Fairness Guarantee</a></h3>
+          <p class="authors"><strong>Faraz Zargari</strong>, Hossein Jazi, Lyndon Hallett, Bo Sun, Xiaoqi Tan</p>
+          <div class="paper-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/1e4ee602db582b0a8c36d24d8e29dd0b-Abstract-Conference.html">Proceedings</a><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/1e4ee602db582b0a8c36d24d8e29dd0b-Paper-Conference.pdf">PDF</a></div>
+        </article>
+        <article class="pub">
+          <p class="venue">IJCAI 2025</p>
+          <h3><a href="https://www.ijcai.org/proceedings/2025/414">Cap-and-Penalize: Competitive Mechanisms for Multi-Phase Regularized Online Allocation</a></h3>
+          <p class="authors">Seyedehkimia Alaviyar, <strong>Faraz Zargari</strong>, John Tyler, Yunwei Ryan Li, Xiaoqi Tan</p>
+          <div class="paper-links"><a href="https://www.ijcai.org/proceedings/2025/414">Proceedings</a><a href="https://www.ijcai.org/proceedings/2025/0414.pdf">PDF</a></div>
+        </article>
+        <article class="pub">
+          <p class="venue">ACM SIGMETRICS / POMACS 2025</p>
+          <h3><a href="https://arxiv.org/abs/2501.15782">Online Allocation with Multi-Class Arrivals: Group Fairness vs Individual Welfare</a></h3>
+          <p class="authors"><strong>Faraz Zargari</strong>, Hossein Nekouyan Jazi, Bo Sun, Xiaoqi Tan</p>
+          <div class="paper-links"><a href="https://www.sigmetrics.org/opentoc/sigmetrics25toc.html">Proceedings</a><a href="https://arxiv.org/abs/2501.15782">arXiv</a><a href="https://arxiv.org/pdf/2501.15782">PDF</a></div>
+        </article>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <ul class="education">
+          <li><strong>PhD, in progress</strong><span>University of Alberta, Canada</span></li>
+          <li><strong>Master's degree</strong><span>University of Alberta, Canada</span></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <footer><div class="wrap">© Faraz Zargari · Academic homepage</div></footer>
+</body>
+</html>
